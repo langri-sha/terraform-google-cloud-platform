@@ -186,14 +186,14 @@ importers:
   .:
     devDependencies:
       '@changesets/cli':
-        specifier: 3.0.3
-        version: 3.0.3
+        specifier: 3.1.0
+        version: 3.1.0
       '@langri-sha/prettier':
         specifier: 0.4.11
         version: 0.4.11(prettier@3.9.9)
       '@langri-sha/projen-project':
         specifier: ^0.56.0
-        version: 0.56.0(@changesets/cli@3.0.3)(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.9.0)(typescript@6.0.3)
+        version: 0.56.0(@changesets/cli@3.1.0)(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)
       '@langri-sha/tsconfig':
         specifier: ^3.0.0
         version: 3.0.0(typescript@6.0.3)
@@ -204,8 +204,8 @@ importers:
         specifier: 0.104.1
         version: 0.104.1(constructs@10.8.1)
       skills:
-        specifier: 1.9.0
-        version: 1.9.0
+        specifier: 1.10.1
+        version: 1.10.1
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -224,8 +224,8 @@ packages:
     resolution: {integrity: sha512-FdS99KzRb4fVUCeMcXcIyUCa6wkUHVyIqFEd1joVERZ+dOVHV77Aq4owRKnfb5LDJ1Ank1ZY+9b0qJG6jGHDIg==}
     engines: {node: ^22.11 || ^24 || >=26}
 
-  '@changesets/cli@3.0.3':
-    resolution: {integrity: sha512-L1i67bMfkK6iC/kDejuNO4pFgTRcWIObsD6Qof2woP1I4M8tj17DGlcpRaTzTv1DYSP5EMwWdEtR8X0Pj5Jg3Q==}
+  '@changesets/cli@3.1.0':
+    resolution: {integrity: sha512-5kiOk7//PkF2M0kdSR/cAlGVSCRH7BGTLjoR3KL/AVUw5/mnT0xFsCh1atajczKbup8tKDnG4UIW2ZpFHn62fw==}
     engines: {node: ^22.11 || ^24 || >=26, npm: '>=10.9.0', pnpm: '>=10.0.0', yarn: '>=4.5.2'}
     hasBin: true
 
@@ -651,8 +651,8 @@ packages:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
 
-  skills@1.9.0:
-    resolution: {integrity: sha512-8p27fa6SnpDLrGIpqbhNIHg8+uukR2lg/0qDoKPk85pU3/zyXiU67tEjvXHLrzybBefIAWpWZ2Oc+enlvSSVqg==}
+  skills@1.10.1:
+    resolution: {integrity: sha512-1MeCSbmkj2h67upAOckv0Wvo22hjnghhJGp7NeBWkmWe0+1Pmmat5apbNd+RfmzpJZHMyD00Ztk+YojglGS6bQ==}
     engines: {node: '>=22.20.0'}
     hasBin: true
 
@@ -707,7 +707,7 @@ snapshots:
     dependencies:
       '@changesets/types': 7.1.0
 
-  '@changesets/cli@3.0.3':
+  '@changesets/cli@3.1.0':
     dependencies:
       '@changesets/apply-release-plan': 8.2.0
       '@changesets/assemble-release-plan': 7.1.0
@@ -811,7 +811,7 @@ snapshots:
       prettier: 3.9.9
       prettier-plugin-ini: 1.3.0
 
-  '@langri-sha/projen-project@0.56.0(@changesets/cli@3.0.3)(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.9.0)(typescript@6.0.3)':
+  '@langri-sha/projen-project@0.56.0(@changesets/cli@3.1.0)(@langri-sha/prettier@0.4.11(prettier@3.9.9))(constructs@10.8.1)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)':
     dependencies:
       constructs: 10.8.1
       hosted-git-info: 10.1.1
@@ -845,10 +845,10 @@ snapshots:
       ramda: 0.32.0
       semver: 7.8.6
     optionalDependencies:
-      '@changesets/cli': 3.0.3
+      '@changesets/cli': 3.1.0
       '@langri-sha/prettier': 0.4.11(prettier@3.9.9)
       prettier: 3.9.9
-      skills: 1.9.0
+      skills: 1.10.1
       typescript: 6.0.3
 
   '@langri-sha/tsconfig@3.0.0(typescript@6.0.3)':
@@ -1073,7 +1073,7 @@ snapshots:
 
   sisteransi@2.0.1: {}
 
-  skills@1.9.0:
+  skills@1.10.1:
     dependencies:
       nostics: 1.4.0
       tar: 7.5.24
