@@ -11,7 +11,7 @@ const project = new Project({
       'https://github.com/langri-sha/terraform-google-cloud-platform/issues',
     homepage:
       'https://github.com/langri-sha/terraform-google-cloud-platform/#readme',
-    minNodeVersion: '26.15.0',
+    minNodeVersion: '26.15.1',
     repository: 'langri-sha/terraform-google-cloud-platform',
     type: 'module',
 
